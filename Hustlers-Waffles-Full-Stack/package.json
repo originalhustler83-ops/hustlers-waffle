@@ -1,0 +1,1 @@
+{"name":"hustlers-waffles","version":"1.0.0","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"start":"node server.mjs","demo":"node --env-file-if-exists=.env.demo server.mjs","test":"node test.mjs"}}

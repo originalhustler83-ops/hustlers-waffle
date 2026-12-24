@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hustlers Waffles — Exceptional food. Exclusively reserved.</title>
+<meta name="description" content="Reserve your Hustlers Waffles experience. Premium stacked waffle sandwiches, prepared for you in limited evening batches.">
+<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="preview-note"><span id="site-status">Checking reservations…</span></div>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Hustlers Waffles home"><img src="assets/logo.svg" alt="Hustlers Waffles"></a>
+  <nav aria-label="Main navigation"><a href="#menu">The menu</a><a href="#reserve">Reservations</a><a href="#club">Hustlers Club</a><a href="#story">Our story</a><button class="text-button" id="account-button" type="button">Sign in</button></nav>
+  <a class="button small" href="#reserve">Reserve a meal <span id="basket-count" class="basket-count" hidden>0</span></a>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="location"><span class="dot"></span> THORNTON HEATH, CROYDON <span>·</span> PRE-ORDER ONLY</div>
+        <h1>Exceptional food.<br><span>Exclusively reserved.</span></h1>
+        <p>Golden waffles. Stacked fillings. A feast made just for you. Book your evening in advance and experience a different kind of hustle.</p>
+        <div class="hero-actions"><a class="button" href="#reserve">Reserve your meal</a><a class="button outline" href="#menu">Explore the menu</a></div>
+        <div class="hero-details"><div><strong>25</strong><span>meal slots per evening</span></div><div><strong>14 days</strong><span>advance reservations</span></div><div><strong>£30–40</strong><span>meal experiences</span></div></div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/food-4.jpg" alt="Signature golden waffle sandwich stacked with beef, egg and melted cheese">
+        <div class="hero-media-caption"><span>THE SIGNATURE</span><strong>Not your average sandwich.</strong></div>
+      </div>
+    </div>
+  </section>
+  <section class="experience-bar">
+    <div><span>01</span><strong>Choose your evening</strong><small>Book at least two weeks ahead.</small></div>
+    <div><span>02</span><strong>Build your feast</strong><small>Choose a meal and your signature waffle.</small></div>
+    <div><span>03</span><strong>Made for you</strong><small>Scheduled collection or local delivery.</small></div>
+  </section>
+  <section class="section menu-section" id="menu">
+    <div class="section-heading"><div><p class="eyebrow">THE HUSTLERS MENU</p><h2>Choose your experience.</h2></div><p>Every package starts with our signature savoury waffle. Pick the feast that suits your appetite.</p></div>
+    <div class="meal-grid" id="menu-grid">
+      <article class="meal" data-meal="classy">
+        <div class="meal-image"><img src="assets/food-10.jpg" alt="Waffle sandwich and fries"><span>THE CLASSIC</span></div>
+        <div class="meal-body"><div class="meal-title"><h3>Classy Meal</h3><strong>£30</strong></div><p>Signature waffle sandwich and golden fries.</p>
+        <label>Choose your waffle<select class="variant"><option>Original Hustler</option><option>Big Boss</option><option>The GOAT</option></select></label><button class="button add-meal" type="button">Add to reservation</button></div>
+      </article>
+      <article class="meal" data-meal="luxury">
+        <div class="meal-image"><img src="assets/food-7.jpg" alt="Loaded waffle sandwich and fries"><span>THE FEAST</span></div>
+        <div class="meal-body"><div class="meal-title"><h3>Luxury Meal</h3><strong>£35</strong></div><p>Signature waffle sandwich, golden fries and chicken wings.</p>
+        <label>Choose your waffle<select class="variant"><option>Original Hustler</option><option>Big Boss</option><option>The GOAT</option></select></label><button class="button add-meal" type="button">Add to reservation</button></div>
+      </article>
+      <article class="meal" data-meal="royal">
+        <div class="meal-image"><img src="assets/food-8.jpg" alt="Hustlers waffle feast"><span>THE FULL EXPERIENCE</span></div>
+        <div class="meal-body"><div class="meal-title"><h3>Royal Meal</h3><strong>£40</strong></div><p>Signature waffle sandwich, fries, wings, apple crumble and custard.</p>
+        <label>Choose your waffle<select class="variant"><option>Original Hustler</option><option>Big Boss</option><option>The GOAT</option></select></label><button class="button add-meal" type="button">Add to reservation</button></div>
+      </article>
+    </div>
+    <div class="menu-note"><details><summary>Our signature waffle sandwiches</summary><div><strong>Original Hustler</strong> — beef patty, plantain, bacon and egg.<br><strong>Big Boss</strong> — chicken, plantain, bacon and egg.<br><strong>The GOAT</strong> — beef, chicken, plantain, bacon and egg.</div></details><details><summary>Ingredients &amp; allergen information</summary><div><span id="allergen-info">See the information on each meal. For dietary questions, contact the restaurant before reserving.</span></div></details></div>
+  </section>
+  <section class="reserve-section" id="reserve">
+    <div class="section reserve-wrap">
+      <div class="section-heading"><div><p class="eyebrow">YOUR EVENING, RESERVED</p><h2>Book the hustle.</h2></div><p>Choose a date, select your meals and collect or get them delivered. Thursday–Sunday. Each individual meal takes one slot.</p></div>
+      <div class="reservation-grid">
+        <div class="reservation-main">
+          <section class="panel date-panel">
+            <div class="panel-head"><span class="step">1</span><div><h3>Select a reservation date</h3><p><span id="cap-copy">20 collection and 5 delivery meal slots per evening.</span></p></div></div>
+            <label>Location<select id="location"></select></label><div class="calendar-nav"><button type="button" id="prev-dates" class="icon-button" aria-label="Previous dates">‹</button><strong id="date-range"></strong><button type="button" class="icon-button" id="next-dates" aria-label="Next dates">›</button></div>
+            <div class="dates" id="date-grid" aria-label="Available dates"></div>
+            <p class="caption" id="date-message">Choose an evening to reserve your meals.</p>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><span class="step">2</span><div><h3>Choose your meals</h3><p>Select from the packages and confirm quantities.</p></div></div>
+            <div class="quick-add">
+              <label>Meal package<select id="quick-meal"><option value="classy">Classy Meal — £30</option><option value="luxury">Luxury Meal — £35</option><option value="royal">Royal Meal — £40</option></select></label>
+              <label>Signature waffle<select id="quick-variant"><option>Original Hustler</option><option>Big Boss</option><option>The GOAT</option></select></label>
+              <button class="button alt" id="quick-add" type="button">Add meal</button>
+            </div>
+            <div id="cart-lines" class="cart-lines"></div>
+            <p class="caption" id="cart-message" role="status">Your reservation contains 0 meals.</p>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><span class="step">3</span><div><h3>Collection or delivery</h3><p>Select your preferred handover time.</p></div></div>
+            <div class="choices"><label class="choice"><input type="radio" name="fulfilment" value="collection" checked><span><strong>Collection</strong><small>8–10 pm · Free</small></span></label><label class="choice"><input type="radio" name="fulfilment" value="delivery"><span><strong>Local delivery</strong><small>5–7 pm · £5 per reservation</small></span></label></div>
+            <div class="fulfil-grid"><label>Preferred time<select id="slot"></select></label><label id="postcode-wrap" hidden>Delivery postcode<input id="postcode" placeholder="e.g. CR7 7AA" maxlength="12" autocomplete="off"></label></div>
+            <label id="address-wrap" hidden>Delivery address<input id="address" autocomplete="street-address" placeholder="House number and street"></label><p class="caption" id="fulfil-note">Collection details will be provided in your confirmation at launch.</p>
+          </section>
+        </div>
+        <aside class="panel order-panel" aria-label="Order summary">
+          <p class="eyebrow">HUSTLERS RESERVATION</p><h3>Your order</h3>
+          <div class="summary-date" id="summary-date">Choose a date to get started</div>
+          <div id="summary-lines" class="summary-lines"><p>Your basket is empty.</p></div>
+          <div class="summary-cost"><div><span>Meals</span><strong id="subtotal">£0.00</strong></div><div><span>Delivery</span><strong id="delivery-cost">£0.00</strong></div><div id="reward-line" hidden><span>Club reward</span><strong id="reward-value">−£0.00</strong></div></div>
+          <div class="reward-box"><div><strong>Hustlers Club</strong><small><span id="reward-caption">Sign in to view your rewards.</span></small></div><button type="button" id="reward-toggle" class="text-button">Apply reward</button></div>
+          <div class="total"><span>Order total</span><strong id="total">£0.00</strong></div>
+          <button class="button checkout-button" id="checkout" type="button" disabled>Continue to checkout</button>
+          <p class="caption"><span id="payment-note">Secure checkout.</span></p>
+          <div id="order-error" role="status" class="order-error"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section class="section club" id="club">
+    <div class="club-copy"><p class="eyebrow">HUSTLERS CLUB</p><h2>Loyalty looks good on you.</h2><p>Make every reservation count. View your qualifying purchases and available rewards, then apply your reward to one individual meal at checkout.</p><div class="club-points"><span>01</span><div><strong>Earn through qualifying meals</strong><p>We record completed purchases.</p></div><span>02</span><div><strong>Track your rewards</strong><p>See your purchase history in one place.</p></div><span>03</span><div><strong>Redeem at checkout</strong><p>One reward applies to one meal, never the entire group order.</p></div></div><a href="#reserve" class="button">Make a reservation</a></div>
+    <div class="member-card"><div class="member-top"><img src="assets/logo.svg" alt="Hustlers Waffles"><span>MEMBER ACCOUNT</span></div><h3>Hustlers Club</h3><p>Your member dashboard</p><div class="member-stats"><div><strong id="member-meals">0</strong><span>Completed meals</span></div><div><strong id="member-orders">0</strong><span>Reservations</span></div></div><div class="club-rule"><strong>Your rewards</strong><span id="club-rule">Sign in to view your rewards.</span></div><div id="order-history" class="history"><p>Sign in to view your reservations.</p></div><button class="text-button" id="club-signin" type="button">Sign in to Hustlers Club</button></div>
+  </section>
+  <section class="story" id="story"><div class="story-image"><img src="assets/food-1.jpg" alt="Signature waffle sandwiches on a serving board"></div><div class="story-copy"><p class="eyebrow">OUR STORY</p><h2>A different kind of hustle.</h2><p>We turned the ordinary sandwich on its head. Golden waffles, bold fillings and no holding back. Now we're bringing the Hustlers experience closer to you — made to order, with time and care.</p><p class="tagline">Feed your inspiration.</p><a class="button" href="#reserve">Reserve your experience</a></div></section>
+</main>
+<footer><img src="assets/logo.svg" alt="Hustlers Waffles"><div><p>Thornton Heath, Croydon · Planned launch</p><p>A Laagha Hustle brand.</p></div><nav aria-label="Footer navigation"><a href="#menu">Menu</a><a href="#reserve">Reservations</a><a href="#club">Hustlers Club</a></nav><small><a href="/admin">Hustlers HQ · Owner access</a></small></footer>
+<dialog id="account-dialog"><div class="checkout-modal"><button type="button" class="close" id="close-account" aria-label="Close">×</button><h3 id="auth-heading">Sign in</h3><p id="auth-description">Manage your bookings and Hustlers Club rewards.</p><form id="auth-form" class="auth-form"><label id="auth-name-wrap" hidden>Name<input id="auth-name" autocomplete="name"></label><label>Email<input id="auth-email" type="email" autocomplete="email" required></label><label>Password<input id="auth-password" type="password" autocomplete="current-password" required minlength="10"></label><button class="button" type="submit" id="auth-submit">Sign in</button><div id="auth-error" role="alert"></div></form><button type="button" class="text-button" id="auth-switch">Create an account</button></div></dialog><dialog id="checkout-dialog"><form method="dialog" class="checkout-modal"><button class="close" value="cancel" aria-label="Close checkout">×</button><div id="checkout-content"></div></form></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body></html>
